@@ -1,4 +1,4 @@
-# gtfs-csv2rdf
+# codeql
 
 Mapping library which transforms GTFS CSV files into GTFS triples using the [GTFS vocabulary](http://vocab.gtfs.org).
 
@@ -7,17 +7,17 @@ Mapping library which transforms GTFS CSV files into GTFS triples using the [GTF
 Requirements:
  * node js
 
-Install using `npm install gtfs-csv2rdf --save`
+Install using `npm install codeql --save`
 
 ### Command Line
 
-In this case, you can install it globally using `npm install -g gtfs-csv2rdf`
+In this case, you can install it globally using `npm install -g codeql`
 
 ```bash
 # First argument: path to gtfs
 # Second argument: the base URI
 # Third argument (optional): the requested format (turtle (default), ntriples or jsonld)
-gtfs-csv2rdf path-to-gtfs.zip http://data.gtfs.org/sample-feed/0.1/ turtle > gtfsintriples.ttl
+codeql path-to-gtfs.zip http://data.gtfs.org/sample-feed/0.1/ turtle > gtfsintriples.ttl
 ```
 ### As a nodejs library
 
@@ -26,7 +26,7 @@ By example:
 ```javascript
 var fs = require('fs');
 var N3 = require('n3');
-var gtfs-csv2rdf = require('gtfs-csv2rdf').zipToTriples;
+var codeql = require('codeql').zipToTriples;
 var path = "/path/to/gtfs.zip";
 if (/(.*\/)?(.*?)\.zip/.exec(path)) {
   var feedname = /(.*\/)?(.*?)\.zip/.exec(path)[2];
@@ -52,4 +52,4 @@ var options = {
 gtfscsv2rdf(fs.createReadStream(path), streamWriter, options);
 ```
 
-For other functions, check out the [main file of the library](https://github.com/OpenTransport/gtfs-csv2rdf/blob/master/lib/gtfs-csv2rdf.js)
+For other functions, check out the [main file of the library](https://github.com/OpenTransport/codeql/blob/master/lib/codeql.js)
