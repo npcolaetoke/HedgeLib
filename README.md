@@ -1,4 +1,4 @@
-# enigma
+# HedgeLib
 
 Mapping library which transforms GTFS CSV files into GTFS triples using the [GTFS vocabulary](http://vocab.gtfs.org).
 
